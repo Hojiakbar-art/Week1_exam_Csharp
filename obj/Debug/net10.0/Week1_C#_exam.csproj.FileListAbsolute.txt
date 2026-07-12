@@ -1,0 +1,14 @@
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\bin\Debug\net10.0\Week1_C#_exam.exe
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\bin\Debug\net10.0\Week1_C#_exam.deps.json
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\bin\Debug\net10.0\Week1_C#_exam.runtimeconfig.json
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\bin\Debug\net10.0\Week1_C#_exam.dll
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\bin\Debug\net10.0\Week1_C#_exam.pdb
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\Week1_C#_exam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\Week1_C#_exam.AssemblyInfoInputs.cache
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\Week1_C#_exam.AssemblyInfo.cs
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\Week1_C#_exam.csproj.CoreCompileInputs.cache
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\Week1_C#_exam.dll
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\refint\Week1_C#_exam.dll
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\Week1_C#_exam.pdb
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\Week1_C#_exam.genruntimeconfig.cache
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\ref\Week1_C#_exam.dll
