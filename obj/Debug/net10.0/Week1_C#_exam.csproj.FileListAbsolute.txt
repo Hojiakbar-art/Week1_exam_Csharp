@@ -12,3 +12,4 @@ C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\refint\Week1
 C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\Week1_C#_exam.pdb
 C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\Week1_C#_exam.genruntimeconfig.cache
 C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\ref\Week1_C#_exam.dll
+C:\Users\Sharifov Hojiakbar\Desktop\Week1_C#_exam\obj\Debug\net10.0\Week1_C#_exam.sourcelink.json
